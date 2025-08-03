@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div1{
+            display: grid;
+            grid-template-columns: 300px 300px 300px;
+            justify-content: center;
+            column-gap: 5px;
+        }
+        .div2:hover{
+
+            transform: rotate(360deg);
+            transition: 3s;
+        }
+        .div3:hover{
+        transform: scale(1.8) ;
+    transition: 3s;
+}
+.div4:hover{
+
+transform: translateX(100px);
+transition: 3s;
+}
+        .div2{
+            height: 400px;
+            background-color:lightblue;
+        }
+        .div3{
+            height: 400px;
+            background-color:lightpink;
+        }
+        .div4{
+            height: 400px;
+            background-color:lightblue;
+        }
+        
+    </style>
+</head>
+<body>
+  <div class="div1">
+<div class="div2"></div>
+<div class="div3"></div>
+<div class="div4"></div>
+<div class="div2"></div>
+<div class="div3"></div>
+<div class="div4"></div>
+  </div>  
+</body>
+</html>

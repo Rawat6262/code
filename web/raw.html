@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-size: 0;
+           
+        }
+    button{
+        color: darkmagenta;
+        font-weight:bolder;
+        background-color: lightblue;
+       border-style: solid;
+    }
+    button:hover{
+        cursor: pointer;
+    }
+    button:active{
+        background-color: darkmagenta;
+        color:lightblue;
+        transition: color 2s, background-color 2s;
+    }
+    .div1{
+        display: flex;
+        flex-direction: row;
+        border: 2px;
+        border-style: solid;
+        height: 100px;
+        align-items: center;
+        justify-content: space-between;
+        width: 1fr;
+        padding-right: 20px;
+    padding-left: 20px;   
+    background:scroll;
+    }
+        .div2{
+            height: 50px;
+            width: 50px;
+        }
+        .image{
+            
+            height: 50px;
+            width: 50px;
+        }
+    .box{
+        width: 1fr;
+        height: 800px;
+        border-style: solid;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    .box2{
+        height: 390px;
+        border-style: solid;
+        display: inline-block;
+    }
+    .logo{
+        height: 55%;
+        width: 50%;
+        border-style: solid;
+    }
+    .logos{
+        border-radius: 100px;
+        width: 50px;
+        margin-top:60px ;
+    }
+    </style>
+</head>
+<body>
+    <div class="div1">
+        <div class="div2">
+            <img class="image" src="scout.png">
+        </div>
+        <button type="submit">
+        Home
+        </button>
+        <button>
+        Contant
+        </button>
+        <button>
+            season
+        </button>
+        <button>
+            trainner
+        </button>
+        <button>
+            About
+        </button>
+    </div>
+    <div class="box">
+<div class="box2">
+<div class="first">
+    <img class="im" src="scout.png" height="160px" width="100%">
+</div>
+<div class="logo" >
+    <img class="logos" src="scout.png" height="50px">
+
+</div>
+</div>
+<div class="box2">
+
+</div>
+<div class="box2">
+
+</div>
+<div class="box2">
+
+</div>
+<div class="box2">
+
+</div>
+<div class="box2">
+
+</div>
+    </div>
+</body>
+</html>

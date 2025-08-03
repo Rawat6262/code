@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // console.log(multiple(2, 4));
+
+        //   function countposition(num) {
+        //       let small = 0,
+        //           big = 0;
+
+        //       num.forEach((ob) => {
+        //           if (ob > 0) {
+        //               big++;
+        //           } else {
+        //               small++;
+        //           }
+        //       });
+        //       console.log(`small ${small}`);
+        //       console.log(`big ${big}`);
+        //   }
+        //   countposition([2, 34, -3, 4, 1])    const multiple = (a, b) => a * b;
+
+
+        // function add(arr, num) {
+        //     arr.forEach(element => {
+        //         console.log(element + num)
+        //     });
+        // }
+        // console.log(add([3, 4, 5], 4))
+
+        function rmegg(food) {
+            let ski = 0;
+            let a = food.filter((aa) => {
+
+                if (aa === 'egg' && ski < 2) {
+                    ski++;
+                    return false;
+
+                } else {
+                    return true;
+                }
+
+            });
+            console.log(ski);
+            return a;
+        }
+        console.log(rmegg(['egg', 'apple', 'egg', 'egg', 'egg', 'ham']))
+    </script>
+
+</body>
+
+</html>

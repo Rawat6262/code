@@ -1,0 +1,1 @@
+dsdfunction now() { [native code] } new user / /

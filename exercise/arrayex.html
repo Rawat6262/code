@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button class="button_class" onclick="but()">add to cart</button>
+    <p class="pra"></p>
+    <script>
+        // let a = ['hello', 'seearch', 'not'];
+        // let ww = 'not';
+
+        // function aa(a, ww) {
+
+        //     for (let i = 0; i < a.length; i++) {
+        //         if (a[i] === 'not') {
+
+        //             return i;
+        //         }
+        //     }
+        //     return -1;
+        // }
+        // console.log(aa(a, ww));
+        // function eggremove() {
+        //     let a = ['egg', 'hum', 'egg', 'apple', 'egg'];
+        //     for (let i = 0; i < a.length; i++) {
+        //         if (a[i] === 'egg') {
+        //             a.splice(i, 1);
+        //         }
+        //     }
+        //     return a;
+        // }
+        // console.log(eggremove());
+        // setTimeout(2, 3000);
+        // console.log(setTimeout());
+        //     let add = function() {
+        //         console.log(2 + 3);
+        //     }
+        //     add();
+
+        //     function runtwice(add) {
+        //         console.log(add);
+        //         console.log(add);
+        //     }
+        //     add(add());
+
+        //     function but() {
+        //         let val = document.querySelector('.button_class');
+        //         val.innerText = setTimeout(function aa() {
+        //             val.innerText = "finshed";
+        //         }, 1000);
+        //         val.innerText = 'loading';
+        //     }
+        // 
+        function but() {
+            let val = document.querySelector('.pra');
+            val.innerText = setTimeout(function aa() {
+                val.innerText = "";
+            }, 2000);
+            val.innerText = 'added';
+        }
+        setInterval(() => {
+            document.title = 'web';
+        }, 1000);
+        setInterval(() => {
+            document.title = 'eb';
+        }, 2000);
+    </script>
+</body>
+
+</html>

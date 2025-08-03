@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background: #212121;
+        }
+    </style>
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // function greet(name) {
+        //     console.log(`hello ${name}`);
+        //     if (!name) {
+        //         console.log('HI there');
+        //     }
+        // }
+        // greet('');
+
+        // function convertTOFahreiteit(celcius) {
+        //     let out = (celcius * 9 / 5) + 32;
+        //     return out;
+        // }
+
+        // let out = convertTOFahreiteit(43);
+        // console.log(out, 'celcius');
+        // let aaa = [1, 22, 3];
+        // console.log(typeof aaa)
+        // console.log(aaa)
+        console.log(null > 0);
+        console.log(null == 0);
+        console.log(null >= 0);
+
+        console.log(undefined == 0);
+        console.log(undefined > 0);
+        console.log(undefined < 0);
+        let gameName = 'himanshu';
+        const anotherString = gameName.slice(-8, 4)
+        console.log(anotherString);
+        console.log(gameName.split('m'));
+        let balance = 100;
+        console.log(balance.toFixed());
+        const otherNumber = 123.8966
+
+        console.log(otherNumber.toPrecision(3));
+
+        const hundreds = 1000000
+        console.log(hundreds.toLocaleString('en-IN'));
+        console.log(Math);
+        console.log(Math.abs(-4));
+        console.log(Math.round(4.6));
+        console.log(Math.ceil(4.2));
+        console.log(Math.floor(4.9));
+        console.log(Math.min(4, 3, 6, 8));
+        console.log((Math.random() * 10) + 1);
+        console.log(Math.max(4, 3, 6, 8));
+        let mydate = new Date();
+        console.log(mydate.toDateString());
+        console.log(mydate.toLocaleDateString());
+        let myArr = [1, 2, 3]
+        myArr.unshift(9)
+        myArr.shift()
+        console.log(myArr)
+        const newArr = myArr.join()
+
+        console.log(myArr);
+        console.log(newArr);
+        let arr = [1, 2, 3];
+        arr.splice(1, 0, 4);
+        console.log(arr)
+
+        let arr2 = [4, 5, 6];
+        let arrr3 = [...arr, ...arr2]
+        console.log(arrr3)
+        console.log(Array.from({
+            name: "hitesh"
+        }))
+        console.log(Array.from("Hitesh"))
+        const balances = 1000;
+
+        if (balances > 500) console.log("test"), console.log("test2");
+
+        let arrr4 = [2, 3, 4455, 6, 76, 6, 5];
+        arrr4.forEach((item, i, j) => console.log(item, i, j))
+
+        const books = [{
+            title: 'Book One',
+            genre: 'Fiction',
+            publish: 1981,
+            edition: 2004
+        }, {
+            title: 'Book Two',
+            genre: 'Non-Fiction',
+            publish: 1992,
+            edition: 2008
+        }, {
+            title: 'Book Three',
+            genre: 'History',
+            publish: 1999,
+            edition: 2007
+        }, {
+            title: 'Book Four',
+            genre: 'Non-Fiction',
+            publish: 1989,
+            edition: 2010
+        }, {
+            title: 'Book Five',
+            genre: 'Science',
+            publish: 2009,
+            edition: 2014
+        }, {
+            title: 'Book Six',
+            genre: 'Fiction',
+            publish: 1987,
+            edition: 2010
+        }, {
+            title: 'Book Seven',
+            genre: 'History',
+            publish: 1986,
+            edition: 1996
+        }, {
+            title: 'Book Eight',
+            genre: 'Science',
+            publish: 2011,
+            edition: 2016
+        }, {
+            title: 'Book Nine',
+            genre: 'Non-Fiction',
+            publish: 1981,
+            edition: 1989
+        }, ];
+        let ca = books.filter((item) => item.edition < 2007)
+        console.log(ca)
+    </script>
+</body>
+
+</html>

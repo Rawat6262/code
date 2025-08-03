@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+          background-color: lightskyblue;
+        }
+        .main{
+          
+            height: 1000px;
+            width: 1fr;
+            border-style: solid;
+          justify-content: center;
+            display: flex;
+            align-items:center;
+        }
+        .login{
+            height: 500px;
+            width: 500px;
+            max-width: 600px;
+            border-style: solid;
+            text-align: center;
+            border-radius: 3px;
+            border-color: rgb(89, 136, 151);
+            box-shadow: 10px 10px 5px ;
+            cursor: pointer;
+        }
+        input{
+            border-width: 4px;
+            height: 40px;
+            width: 300px;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            box-shadow: 10px 10px 2px ;
+        }
+        button{
+            border-radius: 20PX;
+            display:grid;
+            width: 80px;
+            height: 50px;
+    font-weight: bolder;
+            align-items: center;
+            font-size: larger;
+            margin-left: 200px;
+            color: blueviolet;
+            background-color: lightcoral;
+        }
+
+     .header{
+            border-style: solid;
+
+     }
+    </style>
+</head>
+<body>
+    <div class="header"></div>
+    <div class="main">
+        
+        <div class="login">
+            <h1>Login</h1>
+            <input class="login_input" type="text" spellcheck="true" placeholder="Enter_Name">
+            <input class="login_input" type="password" spellcheck="true" placeholder="Enter_Name">
+        <button type="submit">Login</button>
+        </div>
+    </div>
+</body>
+</html>

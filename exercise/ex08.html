@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Js {
+            background-color: black;
+            color: white;
+            border-radius: 20px;
+            border: none;
+            height: 25px;
+            width: 90px;
+        }
+    </style>
+</head>
+
+<body>
+    <p>Youtube Subscribe Button</p>
+    <button class="Js" onclick="
+            Subscribe()     
+        ">Subscribe</button>
+    <p>Amazone shipping Calculation</p>
+    <input placeholder="Cost of product" class="js-input" onkeydown="
+        eve = event.key;
+        ent();
+     ">
+    <button onclick="
+        calculate() ;
+        "> Submit</button>
+    <p class="js-cost"></p>
+    <script>
+        let eve;
+
+        function calculate() {
+            let addingcost = document.querySelector('.js-input');
+            let maincost = Number(addingcost.value);
+            if (maincost <= 40) {
+                maincost += 10;
+            } else {
+                maincost += 0;
+            }
+            document.querySelector('.js-cost').innerHTML = `$${maincost}`;
+        }
+
+        function ent() {
+            if (eve === 'Enter') {
+                let addingcost = document.querySelector('.js-input');
+                let maincost = Number(addingcost.value);
+                if (maincost <= 40) {
+                    maincost += 10;
+                } else {
+                    maincost += 0;
+                }
+                document.querySelector('.js-cost').innerHTML = `$${maincost}`;
+            }
+        }
+
+        //     console.log(typeof addingcost);
+        //     if (addingcost <= 40) {
+        //         console.log(addingcost = addingcost + 10);
+        //     }
+        // }
+
+        function Subscribe() {
+            let Subscribe = document.querySelector('.Js');
+            if (Subscribe.innerText === 'Subscribe') {
+                Subscribe.innerText = 'Subscribed';
+            } else {
+                Subscribe.innerText = 'Subscribe';
+            }
+        };
+    </script>
+</body>
+
+</html>

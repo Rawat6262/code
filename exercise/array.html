@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            padding-left: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bolder;
+            display: flex;
+            justify-content: center;
+        }
+        
+        .head {
+            font-size: 20px;
+            margin: 10px;
+            margin-left: 5px;
+            text-align: center;
+        }
+        
+        .midle {
+            display: flex;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+    <P class="head"> Todo List</P>
+    <div class="midle">
+        <input placeholder="Todo List" class="input_class">
+        <input type="date" class="dates">
+        <button class="button_class" onclick="
+    clik()
+  ">Add</button>
+    </div>
+    <div class="box"></div>
+    <script>
+        const list = [{
+            name: 'home work',
+            duedate: '2001-12-21'
+        }];
+
+        aa();
+
+        function aa() {
+            let aar = '';
+            for (let i = 0; i < list.length; i++) {
+                let str = list[i];
+                let name = str.name;
+                let duedate = str.duedate
+                let html = `<p class="todolist"> ${name} ${duedate}  <button onclick="list.splice(${i},1)
+                  aa()">Delete</button></p>`
+
+                aar += html;
+            }
+            document.querySelector('.box').innerHTML = aar;
+        }
+
+
+        function clik() {
+            let list2 = document.querySelector('.input_class');
+            let list3 = list2.value;
+            let dd = document.querySelector('.dates')
+            let dd2 = dd.value;
+            list.push({
+                name: list3,
+                duedate: dd2
+            })
+            dd.value = '';
+            list2.value = '';
+            aa();
+        }
+    </script>
+</body>
+
+</html>

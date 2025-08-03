@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background: #234552;
+        }
+    </style>
+</head>
+
+<body>
+    <button class="start">start</button>
+    <button class="stop">stop</button>
+    <script>
+        // let intval;
+        // console.log()
+        // let hex = '#';
+
+        // function color() {
+        //     let value = '0123456789ABCDEF';
+
+        //     let start = document.querySelector('.start');
+        //     start.addEventListener('click', () => {
+        //         intval = setInterval(() => {
+        //             for (let i = 0; i < 6; i++) {
+        //                 let num = Math.floor((Math.random() * 16) + 1);
+        //                 hex = hex + value[num];
+        //             }
+        //             document.body.style.background = hex;
+        //             hex = '#'
+        //         }, 500)
+
+        //     })
+        //     console.log(hex)
+        //     let stop = document.querySelector('.stop');
+        //     stop.addEventListener('click', () => {
+        //         clearInterval(intval)
+        //     })
+        // }
+        // color()
+
+
+        // fetch('https://randomuser.me/api').then((res) => res.json()).then((rese) => {
+        //     console.log(rese.results[0].name.title)
+        //     console.log(rese.results[0].name.last)
+        //     console.log(rese.results[0].location.city)
+        //     console.log(rese.results[0].email)
+        // })
+
+
+        // String.prototype.truevalue = function() {
+        //     return this.trim().length
+        // }
+
+        // let aa = '  hr';
+        // // console.log(aa.truevalue())
+        // class user {
+        //     constructor() {
+        //         this.username = 'himasnhu';
+        //     }
+        //     muname() {
+        //         console.log(this.username);
+
+        //     }
+        // }
+        // class seconduser extends user {
+
+        // }
+        // let name = new user();
+        // let name2 = new seconduser();
+        // name.muname()
+        // name2.muname()
+        let aa = {
+            name: 'himasnhu',
+            last: 'rawat'
+        }
+        for (let pop in aa) {
+            console.log(pop, aa[pop])
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>On click Of start Color of background-color is changed</h1>
+    <button class="button1">Start</button>
+    <button class="button2">Stop</button>
+    <script>
+        let a = "abcdef0123456789";
+        let color = '#';
+        let funn = function() {
+            for (let index = 0; index < 6; index++) {
+                color += a[parseInt(Math.random() * 16)];
+            };
+            document.querySelector('body').style.backgroundColor = color;
+            color = '#';
+        };
+        let interval;
+        document.querySelector('.button1').addEventListener('click', function() {
+            interval = setInterval(funn, 1000);
+        });
+        document.querySelector('.button2').addEventListener('click', () => {
+            clearInterval(interval);
+            interval = '';
+        })
+    </script>
+</body>
+
+</html>

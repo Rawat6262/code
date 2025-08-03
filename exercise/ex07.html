@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // const Jsuser = {
+        //     basketball: 2090,
+        //     ['delivary-time']: '3day'
+        // };
+        // console.log(Jsuser);
+        // Jsuser.basketball += 500;
+        // console.log(Jsuser["delivary-time"]);
+        /*  function Compare(ob1, ob2) {
+              if (ob1 <= ob2) {
+                  alert('ob1 is smaller');
+                  return ob1;
+              } else {
+                  alert('ob2 is smaller')
+                  return ob2;
+              }
+          }
+          let ob1 = {
+              prize: 80
+          };
+          let ob2 = {
+              prize: 00
+          };
+          Compare(ob1.prize, ob2.prize); */
+        // function isSameProduct(product1, product2) {
+        //     if (product1 === product2) {
+        //         return true;
+        // //     } else {
+        // //         return false;
+        // //     }
+        // // }
+        // // let pro1 = {
+        // //     name: 'shrit',
+        // //     prize: 80
+        // // };
+        // // let pro2 = {
+        // //     name: 'shrit',
+        // //     prize: 80
+        // // };
+        // // let final = isSameProduct(pro1.name && pro1.prize, pro2.name && pro2.prize);
+        // // alert(final);
+        // const accountId = 144553;
+        // let accountEmail = "hitesh@google.com"
+        // var accountPassword = "12345"
+        // accountCity = "Jaipur"
+        // let accountState;
+
+        // // accountId = 2 // not allowed
+
+
+        // accountEmail = "hc@hc.com"
+        // accountPassword = "21212121"
+        // accountCity = "Bengaluru"
+
+        // console.log(accountId);
+
+        // /*
+        // Prefer not to use var
+        // because of issue in block scope and functional scope
+        // */
+
+
+        // // console.table([accountId, accountEmail, accountPassword, accountCity, accountState])
+
+        // let score = "hitesh"
+
+        // //console.log(typeof score);
+        // //console.log(typeof(score));
+
+        // let valueInNumber = Number(score)
+        // console.log(typeof valueInNumber);
+        // console.log(valueInNumber);
+
+
+        // // "33" => 33
+        // // "33abc" => NaN
+        // //  true => 1; false => 0
+
+        // let isLoggedIn = "y"
+
+        // let booleanIsLoggedIn = Boolean(isLoggedIn)
+        // console.log(booleanIsLoggedIn);
+
+        // // 1 => true; 0 => false
+        // // "" => false
+        // // "hitesh" => true
+
+        // let someNumber = 33
+
+        // let stringNumber = String(someNumber)
+        // console.log(stringNumber);
+        // console.log(typeof stringNumber);
+
+        // // *********************** Operations ***********************
+
+        // let value = 3
+        // let negValue = -value
+        //     // console.log(negValue);
+
+        // // console.log(2+2);
+        // // console.log(2-2);
+        // // console.log(2*2);
+        // // console.log(2**3);
+        // // console.log(2/3);
+        // // console.log(2%3);
+
+        // let str1 = "hello"
+        // let str2 = " hitesh"
+
+        // let str3 = str1 + str2
+        // console.log(str3);
+
+        // // console.log("1" + 2);
+        // // console.log(1 + "2");
+        // // console.log("1" + 2 + 2);
+        // // console.log(1 + 2 + "2");
+
+        // // console.log( (3 + 4) * 5 % 3);
+
+        // // console.log(+true);
+        // // console.log(+"");
+
+        // let num1, num2, num3
+
+        // num1 = num2 = num3 = 2 + 2
+
+        // let gameCounter = 100
+        // gameCounter++;
+        // console.log(gameCounter);
+        // console.log(num1);
+        // console.log(num2);
+
+        // // link to study
+        // // // https://tc39.es/ecma262/multipage/abstract-operations.html#sec-type-conversion
+
+        // const name = "hitesh"
+        // const repoCount = 50
+
+        // // console.log(name + repoCount + " Value");
+
+        // console.log(`Hello my name is ${name} and my repo count is ${repoCount}`);
+
+        // const gameName = new String('hitesh-hc-com')
+
+        // console.log(gameName[0]);
+        // console.log(gameName.__proto__);
+
+
+        // // console.log(gameName.length);
+        // // console.log(gameName.toUpperCase());
+        // console.log(gameName.charAt(2));
+        // console.log(gameName.indexOf('t'));
+
+        // const newString = gameName.substring(0, 4)
+        // console.log(newString);
+
+        // const anotherString = gameName.slice(1, 4)
+        // console.log(anotherString);
+
+        // const newStringOne = "   hitesh    "
+        // console.log(newStringOne);
+        // console.log(newStringOne.trim());
+
+        // const url = "https://hitesh.com/hitesh%20choudhary"
+
+        // console.log(url.replace('%20', '-'))
+
+        // console.log(url.includes('https'))
+
+        // console.log(gameName.split('rr'));
+        // Object.create({
+
+        // // })
+        // const balance = 1000
+
+        // if (balance > 500) console.log("test"), console.log("test2");
+        const myObject = {
+            js: 'javascript',
+            cpp: 'C++',
+            rb: "ruby",
+            swift: "swift by apple"
+        }
+
+        for (const key in myObject) {
+            console.log(`${key} shortcut is for ${myObject[key]}`);
+        }
+
+        const programming = ["js", "rb", "py", "java", "cpp"]
+
+        for (const key in programming) {
+            //console.log(programming[key]);
+        }
+
+        // const map = new Map()
+        // map.set('IN', "India")
+        // map.set('USA', "United States of America")
+        // map.set('Fr', "France")
+        // map.set('IN', "India")
+
+        // for (const key in map) {
+        //     console.log(key);
+        // }
+    </script>
+</body>
+
+</html>

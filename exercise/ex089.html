@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <button>9a</button>
+    <button class="js-button">9b</button> -->
+    <!-- <button onclick="
+        ead();
+    ">Head</button>
+    <button onclick="
+        ail();
+    ">Tail</button>
+    <p class="js-p"></p> -->
+    <input class="js-input" onkeydown="
+    const val = event.key;
+    va(val);
+    ">
+    <button onclick="
+      clickfunction();
+    ">Submit</button>
+    <p class="js-p"></p>
+    <script>
+        let name = 'himashu';
+
+        function clickfunction() {
+            let click = document.querySelector('.js-input');
+            let value = click.value;
+            document.querySelector('.js-p').innerHTML = `Your name is ${value}`;
+        }
+
+        function va(agr) {
+            if (agr === 'Enter') {
+                let click = document.querySelector('.js-input');
+                let value = click.value;
+                document.querySelector('.js-p').innerHTML = `Your name is ${value}`;
+            }
+        }
+
+        // function ead() {
+        //     document.querySelector('.js-p').innerHTML = 'You Chose : head';
+        // }
+
+        // function ail() {
+        //     document.querySelector('.js-p').innerHTML = 'You Chose : Tail';
+        // }
+        // console.log(document.querySelector('button'));
+        // document.querySelector('.js-button').innerText = '9b Done';
+    </script>
+</body>
+
+</html>

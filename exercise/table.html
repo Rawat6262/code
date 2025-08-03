@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+            text-align: center;
+            border: 1px solid black;
+            row-gap: 3px;
+            column-gap: 3px;
+            width: 200px;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <script>
+        let html;
+        document.querySelector('body').addEventListener('keydown', function(e) {
+            html = `  <table>
+    <tr>
+      <th>Key</th>
+      <th>Keycode</th>
+      <th>code</th>
+    </tr>
+    <tr>
+      <td>${e.key}</td>
+      <td>${e.keyCode}</td>
+      <td>${e.code}</td>
+    </tr>
+    
+  </table>`
+            document.querySelector('body').innerHTML = html;
+        })
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 700px;
+        }
+        
+        button {
+            height: 150px;
+            width: 150px;
+        }
+        
+        #yellow {
+            background-color: yellow;
+        }
+        
+        #green {
+            background-color: green;
+        }
+        
+        #white {
+            background-color: white;
+        }
+        
+        #red {
+            background-color: red;
+        }
+        
+        h1 {
+            display: block;
+            position: absolute;
+            top: 200px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h1>Background color changer</h1><br>
+        <button id="yellow">g</button>
+        <button id="green">g</button>
+        <button id="red">g</button>
+        <button id="white">g</button>
+    </div>
+    <script>
+        let bot = document.querySelectorAll('button');
+        let bod = document.body;
+        bot.forEach((bot) => {
+            console.log(bot)
+            bot.addEventListener('mouseover', function(e) {
+                console.log(e.target)
+                if (e.target.id == 'yellow') {
+                    document.body.style.backgroundColor = e.target.id;
+                    bot.addEventListener('click', (r) => {
+                        document.body.style.backgroundColor = 'white';
+                    })
+                } else if (e.target.id == 'green') {
+                    document.body.style.backgroundColor = e.target.id;
+                    bot.addEventListener('click', (r) => {
+                        document.body.style.backgroundColor = 'white';
+                    })
+                } else if (e.target.id == 'red') {
+                    document.body.style.backgroundColor = e.target.id;
+                    bot.addEventListener('click', (r) => {
+                        document.body.style.backgroundColor = 'white';
+                    })
+                } else if (e.target.id == 'white') {
+                    document.body.style.backgroundColor = e.target.id;
+                    bot.addEventListener('click', (r) => {
+                        document.body.style.backgroundColor = 'white';
+                    })
+                }
+            })
+        });
+    </script>
+</body>
+
+</html>
